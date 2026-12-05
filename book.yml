@@ -1,0 +1,23 @@
+slug: al-ghadir
+source_id: 9638
+source_key: "9638-ar-alghadir"
+title:
+  original: "الغدير"
+  en: "Al-Ghadir"
+author:
+  original: "عبدالحسین امینی ( علامه امینی )"
+language: "ar"
+volume_count: 12
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
+issues:
+  - file: "9638-ar-alghadir-j12.epub"
+    problem: "bad-zip"
