@@ -6,11 +6,8 @@ hero:
   title: "الغدیر فی الکتاب و السنه و الادب المجلد 1"
   tagline: "673 فصلاً · 6371 صفحة طباعية · 18457 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/al-ghadir/releases/latest/download/al-ghadir-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/al-ghadir/releases/latest/download/al-ghadir-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/al-ghadir/releases/latest/download/al-ghadir-ar-volumes.zip
       icon: download
 ---
 

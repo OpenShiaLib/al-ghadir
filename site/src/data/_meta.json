@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "عبدالحسین امینی ( علامه امینی )",
-  "volumes": 12
+  "volumes": 12,
+  "exports": "volumes"
 }
